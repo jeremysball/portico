@@ -17,13 +17,8 @@ coming online, pushed to the browser live over SSE — no refresh needed.
 
 ## Quickstart
 
-> **Note:** this repo (and therefore its GHCR package) is currently
-> **private**. The published-image pull below will only work for you and
-> anyone else with repo access until it's made public. Flipping the repo to
-> public does *not* automatically make the package public. That's a
-> separate toggle under the package's own Settings → Danger Zone → Change
-> visibility on GHCR. If you don't have access, use the [Development](#development)
-> path instead; it builds from source and needs no image pull.
+The container image is public. To build it locally instead, see
+[Development](#development).
 
 ```sh
 curl -O https://raw.githubusercontent.com/jeremysball/portico/main/docker-compose.yml
